@@ -1,7 +1,7 @@
         <aside class="admin-sidebar" id="adminSidebar">
             <div class="admin-brand">
                 <a href="{{ route('admin.dashboard') }}">
-                    <img src="http://impaxis.test/assets/logos.png" alt="Impaxis">
+                    <img src="{{ asset('/front/assets/images/logo-impaxis-capital.png') }}" alt="Impaxis">
                     
                 </a>
             </div>
