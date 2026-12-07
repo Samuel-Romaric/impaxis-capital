@@ -82,7 +82,7 @@ class User extends Authenticatable implements HasMedia
     public function getAvatartFullUrl()
     {
         if (is_null($this->getFirstMedia('avatar'))) {
-            return asset('/dashboard/assets/images/default-avatar.jpeg');
+            return asset('/back/assets/images/default-avatar.jpeg');
         }
 
         return $this->getFirstMedia('avatar')->getFullUrl();
@@ -91,8 +91,8 @@ class User extends Authenticatable implements HasMedia
     public function registerMediaCollections(): void
     {
         $this->addMediaCollection('avatar')
-            ->useFallbackUrl('/dashboard/assets/images/default-avatar.jpeg')
-            ->useFallbackPath(public_path('/dashboard/assets/images/default-avatar.jpeg'))
+            ->useFallbackUrl('/back/assets/images/default-avatar.jpeg')
+            ->useFallbackPath(public_path('/back/assets/images/default-avatar.jpeg'))
             ->singleFile();
     }
 }

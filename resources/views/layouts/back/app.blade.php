@@ -13,12 +13,12 @@
 
     <!-- Bootstrap 5 CSS -->
     <link rel="stylesheet" href="{{ asset('front/assets/css/bootstrap-5.1.3/css/bootstrap.min.css') }}">
-    <link href="{{ asset('/dashboard/assets/libs/bootstrap-icons/font/bootstrap-icons.min.css') }}" rel="stylesheet" />
+    <link href="{{ asset('/back/assets/libs/bootstrap-icons/font/bootstrap-icons.min.css') }}" rel="stylesheet" />
 
-    <link href="{{ asset('/dashboard/assets/fonts/feather/feather.css') }}" rel="stylesheet" />
-    <link href="{{ asset('/dashboard/assets/libs/simplebar/dist/simplebar.min.css" rel="stylesheet') }}" />
-    <link rel="stylesheet" href="{{ asset('/dashboard/assets/css/theme.min.css') }}" />
-    <link rel="stylesheet" href="{{ asset('/dashboard/assets/css/admin.css') }}" />
+    <link href="{{ asset('/back/assets/fonts/feather/feather.css') }}" rel="stylesheet" />
+    <link href="{{ asset('/back/assets/libs/simplebar/dist/simplebar.min.css" rel="stylesheet') }}" />
+    <link rel="stylesheet" href="{{ asset('/back/assets/css/theme.min.css') }}" />
+    <link rel="stylesheet" href="{{ asset('/back/assets/css/admin.css') }}" />
 
     @stack('style')
     
@@ -38,9 +38,9 @@
         </div>
     </div>
 
-    <script src="{{ asset('/dashboard/assets/libs/@popperjs/core/dist/umd/popper.min.js') }}"></script>
-    <script src="{{ asset('/dashboard/assets/libs/bootstrap/dist/js/bootstrap.min.js') }}"></script>
-    <script src="{{ asset('/dashboard/assets/libs/simplebar/dist/simplebar.min.js') }}"></script>
+    <script src="{{ asset('/back/assets/libs/@popperjs/core/dist/umd/popper.min.js') }}"></script>
+    <script src="{{ asset('/back/assets/libs/bootstrap/dist/js/bootstrap.min.js') }}"></script>
+    <script src="{{ asset('/back/assets/libs/simplebar/dist/simplebar.min.js') }}"></script>
     <script>
         document.getElementById('sidebarToggle')?.addEventListener('click', () => {
             document.body.classList.toggle('sidebar-open');
