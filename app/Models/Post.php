@@ -12,6 +12,7 @@ class Post extends Model implements HasMedia
     //
     protected $fillable = [
         'category_id',
+        'author_id',
         'title',
         'slug',
         'short_description',
@@ -22,6 +23,24 @@ class Post extends Model implements HasMedia
     public function category() 
     {
         return $this->belongsTo(Category::class);
+    }
+
+    public function author() 
+    {
+        return $this->belongsTo(User::class);
+    }
+
+    public function getStatus() {
+        if ($this->status === 'published') {
+            return 'Publier';
+        }
+
+        return 'Brouillon';
+    }
+
+    public function addMediaCover(string $file): void 
+    {
+        $this->addMediaFromRequest($file)->toMediaCollection('post_cover');
     }
 
     public function deleteMediaImage()

@@ -198,8 +198,8 @@
         Nous connaître - Valeurs
         ========================== */
         .values-section__grid {
-            width: 72%;
-            margin-left: 28%;
+            width: 70%;
+            margin-left: 10%;
         }
 
         .values-section {
@@ -218,6 +218,13 @@
             font-weight: 400;
         }
 
+        .value-item {
+            background: #fff;
+            border: 1px solid var(--border);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
         .value-item svg {
             width: 34px;
             height: 34px;
@@ -232,7 +239,7 @@
         .value-item h3 {
             margin-bottom: 6px;
             color: #202020;
-            font-size: 24px;
+            font-size: 20px;
             font-weight: 400;
         }
 
@@ -287,24 +294,34 @@
                     financières et stratégiques sur les marchés africains.</p>
             </div>
 
-            <div class="about-hero__stats" aria-label="Chiffres clés">
-                <div class="about-hero__stat">
-                    <span class="about-hero__icon" aria-hidden="true">
-                        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M8 12h8"/></svg>
+            <div class="home-hero__stats" aria-label="Chiffres clés">
+                <div class="home-hero__stat">
+                    <span class="home-hero__icon" aria-hidden="true">
+                        <i class="bi bi-calendar2"></i>
                     </span>
-                    <div><strong>15 ans</strong><span>de savoir-faire</span></div>
+                    <div>
+                        <strong>15 ans</strong>
+                        <span>de savoir-faire</span>
+                    </div>
                 </div>
-                <div class="about-hero__stat">
-                    <span class="about-hero__icon" aria-hidden="true">
-                        <svg viewBox="0 0 24 24"><path d="M12 3v18M8 7h6a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h7"/></svg>
+
+                <div class="home-hero__stat">
+                    <span class="home-hero__icon" aria-hidden="true">
+                        <i class="bi bi-wallet"></i>
                     </span>
-                    <div><strong>+1000<br>milliards</strong><span>de FCFA de<br>fonds levés</span></div>
+                    <div>
+                        <strong>+1000 milliards</strong>
+                        <span>de FCFA de fonds levés</span>
+                    </div>
                 </div>
-                <div class="about-hero__stat">
-                    <span class="about-hero__icon" aria-hidden="true">
-                        <svg viewBox="0 0 24 24"><path d="M12 3 4 7v5c0 5 3 8 8 10 5-2 8-5 8-10V7l-8-4Z"/><path d="m9 12 2 2 4-5"/></svg>
+
+                <div class="home-hero__stat">
+                    <span class="home-hero__icon" aria-hidden="true">
+                        <i class="bi bi-bank"></i>
                     </span>
-                    <div><strong>Couverture<br>totale de la zone<br>UEMOA, CEMAC</strong></div>
+                    <div>
+                        <strong>Couverture totale de la zone UEMOA, CEMAC</strong>
+                    </div>
                 </div>
             </div>
         </div>
@@ -435,8 +452,8 @@
     </section>
 
     <section class="page-section fade-up">
-        <div class="container">
-            <div class="d-flex align-items-center">
+        <div class="container d-md-flex align-items-center justify-content-center">
+            <div class="d-flex" style="">
                 <h2 class="section__title">Nos valeurs</h2>
             </div>
             <div class="row gy-5 values-section__grid">

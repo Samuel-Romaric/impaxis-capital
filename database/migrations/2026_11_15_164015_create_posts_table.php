@@ -16,9 +16,11 @@ return new class extends Migration
             $table->string('title');
             $table->string('slug')->unique();
             $table->string('short_description');
+            $table->string('lang')->default('fr');
             $table->longText('description')->nullable();
             $table->enum('status', ['published', 'draft'])->default('draft');
             $table->foreignId('category_id')->constrained('categories')->cascadeOnDelete();
+            $table->foreignId('author_id')->constrained('users')->cascadeOnDelete();
             $table->timestamps();
         });
     }

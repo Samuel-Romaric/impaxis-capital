@@ -10,6 +10,10 @@
                 linear-gradient(90deg, rgba(0, 0, 0, .82), rgba(0, 0, 0, .12)),
                 url("{{ asset('front/assets/images/head-bg.png') }}") center center / cover no-repeat;
         }
+
+        .news-card__body span {
+            background: #ffffff;
+        }
     </style>
 @endpush
 

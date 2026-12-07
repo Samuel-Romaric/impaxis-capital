@@ -19,12 +19,12 @@ class CategorySeeder extends Seeder
             [
                 'title' => 'Conseil financier',
                 'slug' => Str::slug('Conseil financier'),
-                'description' => '',
+                'description' => 'Conseil sur le financement',
             ],
             [
-                'title' => 'Strategie d\'investissement',
+                'title' => "Strategie d'investissement",
                 'slug' => Str::slug('Strategie d\'investissement'),
-                'description' => '',
+                'description' => "Strategie d'investissement en Bourse",
             ],
         ];
 

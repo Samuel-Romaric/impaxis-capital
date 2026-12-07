@@ -15,17 +15,20 @@ Route::name('front.')->group(function () {
 })->middleware(['guest', 'web']);
 
 
+require __DIR__.'/auth.php';
+
+
 /*|--------------------------------------------------------------------------
 | Backoffice Routes
 |--------------------------------------------------------------------------
 | Here is where you can register backoffice routes for your application. These
 | routes are loaded by the RouteServiceProvider within a group which contains the "web" middleware group. Now create something great!   
 */
-Route::name('back.')->group(function () {
+Route::name('admin.')->middleware(['auth', 'verified'])->group(function () {
     require __DIR__.'/back/backoffice.php';
-})->middleware(['auth', 'verified']);
+});
 
-
+// ->middleware(['auth', 'verified']);
 // require __DIR__.'/auth.php';
 
 
